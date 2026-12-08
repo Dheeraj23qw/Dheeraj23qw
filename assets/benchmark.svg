@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="New project benchmark: 2,500 requests per second sustained, 0 errors, about 7.7 ms p95 latency">
+  <title>New project benchmark: 2,500 RPS, 0 errors, ~7.7 ms p95</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.6" stop-color="#16133a"/><stop offset="1" stop-color="#0b2b26"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ebf91"/><stop offset="1" stop-color="#6971e0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter></defs>
+  <style>
+    .h { font: 800 26px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .sub { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #8f94fb; letter-spacing: 2px; }
+    .tile { font: 800 28px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); }
+    .tilel { font: 500 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
+    .note { font: 500 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
+    .barv { font: 700 13px 'Fira Code', Consolas, 'Courier New', monospace; fill: #ffffff; }
+    .axis { font: 600 11px 'Fira Code', Consolas, 'Courier New', monospace; fill: #2ebf91; }
+    .ct { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #b8bdd0; letter-spacing: 1px; }
+  </style>
+  <rect width="960" height="330" rx="18" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="328" rx="17" fill="none" stroke="#2ebf91" stroke-opacity="0.35"/>
+  <circle cx="52" cy="58" r="6" fill="#2ebf91" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="68" y="63" class="sub">NEW PROJECT · IN STEALTH</text>
+  <text x="40" y="104" class="h">Load-tested on Google Cloud</text>
+  <text x="40" y="128" class="note">Go backend · PostgreSQL · Redis · isolated VMs, k6 load generator</text>
+  
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
+      <rect x="40" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
+      <text x="108" y="196" text-anchor="middle" class="tile">2,500</text>
+      <text x="108" y="222" text-anchor="middle" class="tilel">RPS sustained</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.5s" fill="freeze"/>
+      <rect x="190" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
+      <text x="258" y="196" text-anchor="middle" class="tile">0</text>
+      <text x="258" y="222" text-anchor="middle" class="tilel">errors</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
+      <rect x="340" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
+      <text x="408" y="196" text-anchor="middle" class="tile">~7.7 ms</text>
+      <text x="408" y="222" text-anchor="middle" class="tilel">p95 latency</text>
+    </g>
+  <text x="40" y="280" class="note">Ramped 300 → 2,500 RPS, each stage passing before the next.</text>
+  <text x="520" y="70" class="ct">RPS LADDER</text>
+  <line x1="520" y1="268" x2="920" y2="268" stroke="#ffffff" stroke-opacity="0.15"/>
+  
+    <rect x="520" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="18" begin="0.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="250" begin="0.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="543" y="242" text-anchor="middle" class="barv" opacity="0">300
+      <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/></text>
+    <text x="543" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+    <rect x="590.8" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="30" begin="0.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="238" begin="0.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="613.8" y="230" text-anchor="middle" class="barv" opacity="0">500
+      <animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.3s" fill="freeze"/></text>
+    <text x="613.8" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+    <rect x="661.6" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="60" begin="0.80s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="208" begin="0.80s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="684.6" y="200" text-anchor="middle" class="barv" opacity="0">1k
+      <animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.3s" fill="freeze"/></text>
+    <text x="684.6" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+    <rect x="732.4" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="90" begin="1.05s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="178" begin="1.05s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="755.4" y="170" text-anchor="middle" class="barv" opacity="0">1.5k
+      <animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.3s" fill="freeze"/></text>
+    <text x="755.4" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+    <rect x="803.2" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="120" begin="1.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="148" begin="1.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="826.2" y="140" text-anchor="middle" class="barv" opacity="0">2k
+      <animate attributeName="opacity" from="0" to="1" begin="1.90s" dur="0.3s" fill="freeze"/></text>
+    <text x="826.2" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+    <rect x="874" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
+      <animate attributeName="height" from="0" to="150" begin="1.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="y" from="268" to="118" begin="1.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+    </rect>
+    <text x="897" y="110" text-anchor="middle" class="barv" opacity="0">2.5k
+      <animate attributeName="opacity" from="0" to="1" begin="2.15s" dur="0.3s" fill="freeze"/></text>
+    <text x="897" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+</svg>

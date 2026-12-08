@@ -14,12 +14,12 @@
   <img src="https://img.shields.io/github/followers/Dheeraj23qw?label=Followers&style=for-the-badge&color=302b63" />
 </p>
 
+---
+
+## New project — in stealth
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
-  </picture>
+  <img src="./assets/benchmark.svg" alt="New project benchmark on Google Cloud: 2,500 RPS sustained, 0 errors, about 7.7 ms p95 latency, ramped 300 to 2,500 RPS" width="100%" />
 </p>
 
 ---
@@ -76,12 +76,12 @@
 ## Projects
 
 <p align="center">
-  <a href="https://github.com/Dheeraj23qw/chorpolice-playstore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dheeraj23qw&repo=chorpolice-playstore&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Dheeraj23qw/machine-learning-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dheeraj23qw&repo=machine-learning-portfolio&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Dheeraj23qw/chorpolice-playstore"><img src="./assets/card-chorpolice-playstore.svg" width="49%" alt="chorpolice-playstore" /></a>
+  <a href="https://github.com/Dheeraj23qw/machine-learning-portfolio"><img src="./assets/card-machine-learning-portfolio.svg" width="49%" alt="machine-learning-portfolio" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Dheeraj23qw/expo-to-playstore-automation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dheeraj23qw&repo=expo-to-playstore-automation&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Dheeraj23qw/git-multiple-accounts-windows"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Dheeraj23qw&repo=git-multiple-accounts-windows&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/Dheeraj23qw/expo-to-playstore-automation"><img src="./assets/card-expo-to-playstore-automation.svg" width="49%" alt="expo-to-playstore-automation" /></a>
+  <a href="https://github.com/Dheeraj23qw/git-multiple-accounts-windows"><img src="./assets/card-git-multiple-accounts-windows.svg" width="49%" alt="git-multiple-accounts-windows" /></a>
 </p>
 
 | Machine learning | What it does |
@@ -121,26 +121,10 @@
 
 ---
 
-## GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dheeraj23qw&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dheeraj23qw&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+## Contribution streak
 
 <p align="center">
   <img width="98%" src="https://streak-stats.demolab.com/?user=Dheeraj23qw&theme=tokyonight&hide_border=true&stroke=2ebf91&ring=6971e0&fire=2ebf91" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dheeraj23qw&theme=tokyo-night&hide_border=true&area=true&color=2ebf91&line=6971e0&point=ffffff" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dheeraj23qw/Dheeraj23qw/output/github-snake-dark.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Dheeraj23qw/Dheeraj23qw/output/github-snake.svg" />
-  </picture>
 </p>
 
 ---
