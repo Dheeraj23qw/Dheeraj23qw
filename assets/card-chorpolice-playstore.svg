@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" role="img" aria-label="chorpolice-playstore">
+  <title>chorpolice-playstore</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.6" stop-color="#16133a"/><stop offset="1" stop-color="#0b2b26"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2ebf91"/><stop offset="1" stop-color="#6971e0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter></defs>
+  <style>
+    .n { font: 700 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
+    .d { font: 400 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
+    .m { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #b8bdd0; }
+  </style>
+  <rect width="460" height="150" rx="14" fill="url(#bg)"/>
+  <rect x="1" y="1" width="458" height="148" rx="13" fill="none" stroke="#2ebf91" stroke-opacity="0.3"/>
+  <rect x="24" y="22" width="34" height="4" rx="2" fill="url(#accent)"/>
+  <text x="24" y="48" class="n">chorpolice-playstore</text>
+  <text x="24" y="70" class="d">Zero-cloud P2P local multiplayer Android strategy game built</text><text x="24" y="89" class="d">with React Native, raw TCP Sockets &amp; Redux. 1,000+ organic</text><text x="24" y="108" class="d">downloads (4.4★) on Play Store.</text>
+  <circle cx="30" cy="130" r="5" fill="#3178c6"/>
+  <text x="42" y="134" class="m">TypeScript</text>
+  <text x="436" y="134" text-anchor="end" class="m">★ 2</text>
+</svg>
