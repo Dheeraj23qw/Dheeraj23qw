@@ -14,6 +14,14 @@
   <img src="https://img.shields.io/github/followers/Dheeraj23qw?label=Followers&style=for-the-badge&color=302b63" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
+  </picture>
+</p>
+
 ---
 
 ## About me
@@ -24,14 +32,14 @@ focus:
   - High-throughput backends (Go, PostgreSQL, Redis, job queues)
   - Mobile apps that feel native on budget Android phones (React Native / Expo)
   - Applied machine learning (XGBoost, NLP, imbalanced data)
-currently_building: Memegram — a social media app with a Go backend and a Rust media pipeline
+currently_building: a social media platform with a Go backend and a Rust media pipeline (private)
 shipped: Chor Police — live on Google Play, 1,000+ organic downloads, 4.4★
 philosophy: "Evidence before claims. Benchmark it, test it, then ship it."
 ```
 
 ---
 
-## Currently building — Memegram
+## Currently building — a social media platform (private)
 
 <table>
 <tr>
@@ -45,7 +53,7 @@ A full social media platform (posts, stories, reels, chat), built like productio
 - Privacy-first media: private buckets, signed URLs, fail-closed withdrawal, durable CDN purges
 - Real-time chat on self-hosted **Tinode**
 
-<sub>Private repository — architecture write-ups coming soon.</sub>
+<sub>Private project — architecture write-ups coming soon.</sub>
 
 </td>
 <td width="45%" valign="top">
@@ -129,6 +137,12 @@ A full social media platform (posts, stories, reels, chat), built like productio
 ---
 
 ## Tech stack
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=go,rust,ts,py,cpp,react,nextjs,tailwind,nodejs,express,fastapi,graphql,postgres,redis,mongodb,sqlite,supabase,firebase,gcp,cloudflare,docker,nginx,githubactions,git,vercel,androidstudio,pytorch,sklearn&perline=14" />
+  </a>
+</p>
 
 | Category | Technologies |
 |:--|:--|
