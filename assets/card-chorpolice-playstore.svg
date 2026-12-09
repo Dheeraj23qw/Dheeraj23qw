@@ -1,26 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" role="img" aria-label="chorpolice-playstore">
-  <title>chorpolice-playstore</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.6" stop-color="#16133a"/><stop offset="1" stop-color="#0b2b26"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ebf91"/><stop offset="1" stop-color="#6971e0"/>
-    </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter></defs>
-  <style>
-    .n { font: 700 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
-    .d { font: 400 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
-    .m { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #b8bdd0; }
-  </style>
-  <rect width="460" height="150" rx="14" fill="url(#bg)"/>
-  <rect x="1" y="1" width="458" height="148" rx="13" fill="none" stroke="#2ebf91" stroke-opacity="0.3"/>
-  <rect x="24" y="22" width="34" height="4" rx="2" fill="url(#accent)"/>
-  <text x="24" y="48" class="n">chorpolice-playstore</text>
-  <text x="24" y="70" class="d">Zero-cloud P2P local multiplayer Android strategy game built</text><text x="24" y="89" class="d">with React Native, raw TCP Sockets &amp; Redux. 1,000+ organic</text><text x="24" y="108" class="d">downloads (4.4★) on Play Store.</text>
-  <circle cx="30" cy="130" r="5" fill="#3178c6"/>
-  <text x="42" y="134" class="m">TypeScript</text>
-  <text x="436" y="134" text-anchor="end" class="m">★ 2</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="459" height="183" viewBox="0 0 459 183" role="img" aria-label="chorpolice-playstore">
+<title>chorpolice-playstore</title>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs>
+<style>
+.tb{font:500 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#71717a}
+.n{font:700 17px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#fafafa}.d{font:400 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a1a1aa}.m{font:600 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#a1a1aa}
+</style>
+<rect x="7" y="7" width="452" height="176" rx="12" fill="#080808"/><rect x="6" y="6" width="452" height="176" rx="12" fill="#0b0b0b"/><rect x="5" y="5" width="452" height="176" rx="12" fill="#0d0d0d"/><rect x="4" y="4" width="452" height="176" rx="12" fill="#101010"/><rect x="3" y="3" width="452" height="176" rx="12" fill="#121212"/><rect x="2" y="2" width="452" height="176" rx="12" fill="#151515"/><rect x="1" y="1" width="452" height="176" rx="12" fill="#171717"/><rect x="0" y="0" width="452" height="176" rx="12" fill="url(#f)" stroke="#2a2a2e"/><path d="M12 0.75H440" stroke="#52525b" stroke-opacity="0.7"/><path d="M0 30V12a12 12 0 0 1 12 -12H440a12 12 0 0 1 12 12V30Z" fill="#111113"/><path d="M0 30H452" stroke="#232326"/><circle cx="22" cy="15" r="5" fill="#3f3f46"/><circle cx="40" cy="15" r="5" fill="#52525b"/><circle cx="58" cy="15" r="5" fill="#71717a"/><text x="226" y="19" text-anchor="middle" class="tb">repo</text><text x="22" y="62" class="n">chorpolice-playstore</text><text x="22" y="86" class="d">Zero-cloud P2P local multiplayer Android strategy game</text><text x="22" y="105" class="d">built with React Native, raw TCP sockets and Redux. 1,000+</text><text x="22" y="124" class="d">organic downloads (4.4 rating) on the Play Store.</text><circle cx="27" cy="156" r="5" fill="#d4d4d8"/><text x="39" y="160" class="m">TypeScript</text><g transform="translate(394 147) scale(0.8)"><path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" fill="#a1a1aa"/></g><text x="430" y="160" text-anchor="end" class="m">2</text>
 </svg>
