@@ -54,40 +54,46 @@
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="0.6s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="150" class="cmd">$ whoami</text>
-    <text x="360" y="168" class="val">Dheeraj Kumar Yadav — full-stack &amp; backend engineer</text>
+    <text x="360" y="140" class="cmd">$ whoami</text>
+    <text x="360" y="157" class="val">Dheeraj Kumar Yadav — full-stack &amp; backend engineer</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="1.3s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="188" class="cmd">$ stack</text>
-    <text x="360" y="206" class="val">Go · Rust · TypeScript · React Native · PostgreSQL · Redis</text>
+    <text x="360" y="174" class="cmd">$ work</text>
+    <text x="360" y="191" class="val">AI/ML Trainee @ Tiger Analytics</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="2.0s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="226" class="cmd">$ shipped</text>
-    <text x="360" y="244" class="val">Chor Police on Google Play — 1,000+ downloads · 4.4★</text>
+    <text x="360" y="208" class="cmd">$ stack</text>
+    <text x="360" y="225" class="val">Go · Rust · TypeScript · React Native · PostgreSQL · Redis</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="2.7s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="2.7s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="264" class="cmd">$ benchmarked</text>
-    <text x="360" y="282" class="val">Go backend load-tested to 2,500 RPS · 0 errors · ~7.7 ms p95</text>
+    <text x="360" y="242" class="cmd">$ shipped</text>
+    <text x="360" y="259" class="val">Chor Police on Google Play — 1,000+ downloads · 4.4★</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="3.4s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="3.4s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="302" class="cmd">$ now</text>
-    <text x="360" y="320" class="val">building something new — in stealth mode [classified]</text>
+    <text x="360" y="276" class="cmd">$ benchmarked</text>
+    <text x="360" y="293" class="val">Go backend load-tested to 2,500 RPS · 0 errors · ~7.7 ms p95</text>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="4.1s" dur="0.4s" fill="freeze"/>
     <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="4.1s" dur="0.4s" fill="freeze"/>
-    <text x="360" y="340" class="cmd">$ motto</text>
-    <text x="360" y="358" class="val">evidence before claims. benchmark it, test it, ship it.</text>
+    <text x="360" y="310" class="cmd">$ now</text>
+    <text x="360" y="327" class="val">building something new — in stealth mode [classified]</text>
   </g>
-  <rect x="360" y="374" width="10" height="16" fill="#2ebf91" opacity="0">
-    <animate attributeName="opacity" values="0;1;0" dur="1s" begin="4.8s" repeatCount="indefinite"/>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="4.8s" dur="0.4s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="24 0" to="0 0" begin="4.8s" dur="0.4s" fill="freeze"/>
+    <text x="360" y="344" class="cmd">$ motto</text>
+    <text x="360" y="361" class="val">evidence before claims. benchmark it, test it, ship it.</text>
+  </g>
+  <rect x="360" y="372" width="10" height="16" fill="#2ebf91" opacity="0">
+    <animate attributeName="opacity" values="0;1;0" dur="1s" begin="5.5s" repeatCount="indefinite"/>
   </rect>
 </svg>
