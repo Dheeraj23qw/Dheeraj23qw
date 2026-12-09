@@ -78,19 +78,31 @@
   <a href="https://github.com/Dheeraj23qw/git-multiple-accounts-windows"><img src="./assets/card-git-multiple-accounts-windows.svg" width="49%" alt="git-multiple-accounts-windows" /></a>
 </p>
 
-| Machine learning | What it does |
-|:--|:--|
-| [credit-card-fraud-screener](https://github.com/Dheeraj23qw/credit-card-fraud-screener) | Real-time fraud screening under extreme class imbalance (cost-sensitive XGBoost, PR-AUC tuning) |
-| [customer-churn-prediction](https://github.com/Dheeraj23qw/customer-churn-prediction) | End-to-end churn pipeline plus a Streamlit app (LogReg, Random Forest, tuned XGBoost) |
-| [house-price-prediction](https://github.com/Dheeraj23qw/house-price-prediction) | Property valuation with hedonic feature engineering and an XGBoost regressor |
-| [movie-recommendation-system](https://github.com/Dheeraj23qw/movie-recommendation-system) | Content-based recommender: TF-IDF metadata soup and cosine similarity |
+<br/>
 
-| Developer guides | |
-|:--|:--|
-| [windows-expo-connection-firewall-fix](https://github.com/Dheeraj23qw/windows-expo-connection-firewall-fix) | Fix Expo "Connection Timed Out" on Windows |
-| [git-tags-and-releases-guide](https://github.com/Dheeraj23qw/git-tags-and-releases-guide) | Tags, releases and production branching, explained |
-| [Git-Branching-Release-Strategy-Explained-Through-Real-Experience](https://github.com/Dheeraj23qw/Git-Branching-Release-Strategy-Explained-Through-Real-Experience) | Branching strategy, told as a real story |
-| [realworld-fullstack-architecture](https://github.com/Dheeraj23qw/realworld-fullstack-architecture) | A production-grade full-stack folder structure |
+<img src="./assets/h-ml.svg" alt="Machine learning" width="100%" />
+
+<p align="center">
+  <a href="https://github.com/Dheeraj23qw/credit-card-fraud-screener"><img src="./assets/card-credit-card-fraud-screener.svg" width="49%" alt="credit-card-fraud-screener" /></a>
+  <a href="https://github.com/Dheeraj23qw/customer-churn-prediction"><img src="./assets/card-customer-churn-prediction.svg" width="49%" alt="customer-churn-prediction" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Dheeraj23qw/house-price-prediction"><img src="./assets/card-house-price-prediction.svg" width="49%" alt="house-price-prediction" /></a>
+  <a href="https://github.com/Dheeraj23qw/movie-recommendation-system"><img src="./assets/card-movie-recommendation-system.svg" width="49%" alt="movie-recommendation-system" /></a>
+</p>
+
+<br/>
+
+<img src="./assets/h-guides.svg" alt="Developer guides" width="100%" />
+
+<p align="center">
+  <a href="https://github.com/Dheeraj23qw/windows-expo-connection-firewall-fix"><img src="./assets/card-windows-expo-connection-firewall-fix.svg" width="49%" alt="windows-expo-connection-firewall-fix" /></a>
+  <a href="https://github.com/Dheeraj23qw/git-tags-and-releases-guide"><img src="./assets/card-git-tags-and-releases-guide.svg" width="49%" alt="git-tags-and-releases-guide" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Dheeraj23qw/Git-Branching-Release-Strategy-Explained-Through-Real-Experience"><img src="./assets/card-git-branching-release-strategy-explained-through-real-experience.svg" width="49%" alt="Git-Branching-Release-Strategy-Explained-Through-Real-Experience" /></a>
+  <a href="https://github.com/Dheeraj23qw/realworld-fullstack-architecture"><img src="./assets/card-realworld-fullstack-architecture.svg" width="49%" alt="realworld-fullstack-architecture" /></a>
+</p>
 
 <br/>
 

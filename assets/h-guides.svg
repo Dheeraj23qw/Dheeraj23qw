@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="52" viewBox="0 0 960 52" role="img" aria-label="developer_guides">
+<title>developer_guides</title>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs>
+<style>
+.tb{font:500 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#71717a}
+.h{font:700 22px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace}
+</style>
+<rect x="0.5" y="0.5" width="959" height="51" rx="10" fill="#0a0a0a" stroke="#27272a"/><text x="20" y="34" class="h" xml:space="preserve"><tspan fill="#52525b">// </tspan><tspan fill="#f4f4f5">developer_guides</tspan></text>
+<path d="M267.2 27H940" stroke="#27272a"/>
+</svg>
