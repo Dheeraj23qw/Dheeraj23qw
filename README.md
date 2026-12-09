@@ -27,15 +27,15 @@
 ## About me
 
 <p align="center">
-  <img src="./about.svg" alt="About me: full-stack and backend engineer, currently an AI/ML Trainee at Tiger Analytics. Stack: Go, Rust, TypeScript, React Native, PostgreSQL, Redis. Shipped Chor Police on Google Play. Currently building something new in stealth mode." width="100%" />
+  <img src="./about.svg" alt="Dheeraj Kumar Yadav, full-stack and backend engineer. Role: AI/ML Trainee at Tiger Analytics. Focus: backend systems, mobile apps and machine learning. Shipped Chor Police on Google Play (1,000+ installs, 4.4 rating). Go backend load-tested to 2,500 requests per second with 0 errors and 7.7 ms p95. Building a new product with Go, Rust and React Native." width="100%" />
 </p>
 
-<p align="center"><b>💼 Currently:</b> AI/ML Trainee @ <a href="https://www.linkedin.com/company/tiger-analytics/"><b>Tiger Analytics</b></a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/company/tiger-analytics/"><img src="https://img.shields.io/badge/Tiger%20Analytics-AI%2FML%20Trainee-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a" alt="AI/ML Trainee at Tiger Analytics (LinkedIn)" /></a>
+</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/company/tiger-analytics/"><img src="https://img.shields.io/badge/WORKING%20AT-TIGER%20ANALYTICS%20%C2%B7%20AI%2FML%20TRAINEE-0f0c29?style=for-the-badge&labelColor=f58220" /></a>
-  <img src="https://img.shields.io/badge/NOW%20BUILDING-STEALTH%20MODE-0f0c29?style=for-the-badge&labelColor=2ebf91" />
-  <img src="https://img.shields.io/badge/STATUS-COMING%20SOON-0f0c29?style=for-the-badge&labelColor=6971e0" />
+  <img src="https://skillicons.dev/icons?i=go,rust,ts,react,postgres,redis,python,pytorch,sklearn,docker,gcp&theme=dark" alt="Go, Rust, TypeScript, React, PostgreSQL, Redis, Python, PyTorch, scikit-learn, Docker, Google Cloud" />
 </p>
 
 ---
