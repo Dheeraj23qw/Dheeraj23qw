@@ -1,96 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="New project benchmark: 2,500 requests per second sustained, 0 errors, about 7.7 ms p95 latency">
-  <title>New project benchmark: 2,500 RPS, 0 errors, ~7.7 ms p95</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f0c29"/><stop offset="0.6" stop-color="#16133a"/><stop offset="1" stop-color="#0b2b26"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#2ebf91"/><stop offset="1" stop-color="#6971e0"/>
-    </linearGradient>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter></defs>
-  <style>
-    .h { font: 800 26px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; }
-    .sub { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #8f94fb; letter-spacing: 2px; }
-    .tile { font: 800 28px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: url(#accent); }
-    .tilel { font: 500 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
-    .note { font: 500 13px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #b8bdd0; }
-    .barv { font: 700 13px 'Fira Code', Consolas, 'Courier New', monospace; fill: #ffffff; }
-    .axis { font: 600 11px 'Fira Code', Consolas, 'Courier New', monospace; fill: #2ebf91; }
-    .ct { font: 600 12px 'Fira Code', Consolas, 'Courier New', monospace; fill: #b8bdd0; letter-spacing: 1px; }
-  </style>
-  <rect width="960" height="330" rx="18" fill="url(#bg)"/>
-  <rect x="1" y="1" width="958" height="328" rx="17" fill="none" stroke="#2ebf91" stroke-opacity="0.35"/>
-  <circle cx="52" cy="58" r="6" fill="#2ebf91" filter="url(#glow)">
-    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
-  </circle>
-  <text x="68" y="63" class="sub">NEW PROJECT · IN STEALTH</text>
-  <text x="40" y="104" class="h">Load-tested on Google Cloud</text>
-  <text x="40" y="128" class="note">Go backend · PostgreSQL · Redis · isolated VMs, k6 load generator</text>
-  
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/>
-      <rect x="40" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
-      <text x="108" y="196" text-anchor="middle" class="tile">2,500</text>
-      <text x="108" y="222" text-anchor="middle" class="tilel">RPS sustained</text>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.5s" fill="freeze"/>
-      <rect x="190" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
-      <text x="258" y="196" text-anchor="middle" class="tile">0</text>
-      <text x="258" y="222" text-anchor="middle" class="tilel">errors</text>
-    </g>
-    <g opacity="0">
-      <animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.5s" fill="freeze"/>
-      <rect x="340" y="150" width="136" height="92" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#2ebf91" stroke-opacity="0.35"/>
-      <text x="408" y="196" text-anchor="middle" class="tile">~7.7 ms</text>
-      <text x="408" y="222" text-anchor="middle" class="tilel">p95 latency</text>
-    </g>
-  <text x="40" y="280" class="note">Ramped 300 → 2,500 RPS, each stage passing before the next.</text>
-  <text x="520" y="70" class="ct">RPS LADDER</text>
-  <line x1="520" y1="268" x2="920" y2="268" stroke="#ffffff" stroke-opacity="0.15"/>
-  
-    <rect x="520" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="18" begin="0.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="250" begin="0.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="543" y="242" text-anchor="middle" class="barv" opacity="0">300
-      <animate attributeName="opacity" from="0" to="1" begin="0.90s" dur="0.3s" fill="freeze"/></text>
-    <text x="543" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
-    <rect x="590.8" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="30" begin="0.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="238" begin="0.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="613.8" y="230" text-anchor="middle" class="barv" opacity="0">500
-      <animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.3s" fill="freeze"/></text>
-    <text x="613.8" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
-    <rect x="661.6" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="60" begin="0.80s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="208" begin="0.80s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="684.6" y="200" text-anchor="middle" class="barv" opacity="0">1k
-      <animate attributeName="opacity" from="0" to="1" begin="1.40s" dur="0.3s" fill="freeze"/></text>
-    <text x="684.6" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
-    <rect x="732.4" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="90" begin="1.05s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="178" begin="1.05s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="755.4" y="170" text-anchor="middle" class="barv" opacity="0">1.5k
-      <animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.3s" fill="freeze"/></text>
-    <text x="755.4" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
-    <rect x="803.2" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="120" begin="1.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="148" begin="1.30s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="826.2" y="140" text-anchor="middle" class="barv" opacity="0">2k
-      <animate attributeName="opacity" from="0" to="1" begin="1.90s" dur="0.3s" fill="freeze"/></text>
-    <text x="826.2" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
-    <rect x="874" y="268" width="46" height="0" rx="6" fill="url(#accent)" opacity="0.9">
-      <animate attributeName="height" from="0" to="150" begin="1.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-      <animate attributeName="y" from="268" to="118" begin="1.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
-    </rect>
-    <text x="897" y="110" text-anchor="middle" class="barv" opacity="0">2.5k
-      <animate attributeName="opacity" from="0" to="1" begin="2.15s" dur="0.3s" fill="freeze"/></text>
-    <text x="897" y="288" text-anchor="middle" class="axis">✓ 0 err</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="338" viewBox="0 0 960 338" role="img" aria-label="New project benchmark on Google Cloud: 2,500 RPS sustained, 0 errors, about 7.7 ms p95, ramped 300 to 2,500 RPS">
+<title>New project benchmark on Google Cloud: 2,500 RPS sustained, 0 errors, about 7.7 ms p95, ramped 300 to 2,500 RPS</title>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient><linearGradient id="tf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient><linearGradient id="bf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e4e4e7"/><stop offset="1" stop-color="#52525b"/></linearGradient></defs>
+<style>
+.tb{font:500 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#71717a}
+.h{font:800 26px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#fafafa}.sub{font:600 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#a1a1aa;letter-spacing:2px}.n{font:500 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a1a1aa}.tv{font:800 27px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#fafafa}.tl{font:500 13px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#a1a1aa}.bv{font:700 13px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#fafafa}.ax{font:600 11px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#71717a}
+</style>
+<rect x="8" y="8" width="952" height="330" rx="14" fill="#080808"/><rect x="7" y="7" width="952" height="330" rx="14" fill="#0a0a0a"/><rect x="6" y="6" width="952" height="330" rx="14" fill="#0d0d0d"/><rect x="5" y="5" width="952" height="330" rx="14" fill="#0f0f0f"/><rect x="4" y="4" width="952" height="330" rx="14" fill="#111111"/><rect x="3" y="3" width="952" height="330" rx="14" fill="#131313"/><rect x="2" y="2" width="952" height="330" rx="14" fill="#161616"/><rect x="1" y="1" width="952" height="330" rx="14" fill="#181818"/><rect x="0" y="0" width="952" height="330" rx="14" fill="url(#f)" stroke="#2a2a2e"/><path d="M14 0.75H938" stroke="#52525b" stroke-opacity="0.7"/><path d="M0 34V14a14 14 0 0 1 14 -14H938a14 14 0 0 1 14 14V34Z" fill="#111113"/><path d="M0 34H952" stroke="#232326"/><circle cx="22" cy="17" r="5" fill="#3f3f46"/><circle cx="40" cy="17" r="5" fill="#52525b"/><circle cx="58" cy="17" r="5" fill="#71717a"/><text x="476" y="21" text-anchor="middle" class="tb">benchmark · google cloud</text><circle cx="40" cy="70" r="5" fill="#fafafa"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="54" y="75" class="sub">NEW PROJECT · IN STEALTH</text>
+<text x="32" y="112" class="h">Load-tested on Google Cloud</text>
+<text x="32" y="136" class="n">Go backend · PostgreSQL · Redis · isolated VMs · k6 load generator</text>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.5s" fill="freeze"/><rect x="37" y="163" width="132" height="90" rx="10" fill="#080808"/><rect x="36" y="162" width="132" height="90" rx="10" fill="#0c0c0c"/><rect x="35" y="161" width="132" height="90" rx="10" fill="#0f0f0f"/><rect x="34" y="160" width="132" height="90" rx="10" fill="#131313"/><rect x="33" y="159" width="132" height="90" rx="10" fill="#161616"/><rect x="32" y="158" width="132" height="90" rx="10" fill="url(#tf)" stroke="#2a2a2e"/><path d="M42 158.75H154" stroke="#52525b" stroke-opacity="0.7"/><text x="98" y="204" text-anchor="middle" class="tv">2,500</text><text x="98" y="228" text-anchor="middle" class="tl">RPS sustained</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.5s" fill="freeze"/><rect x="185" y="163" width="132" height="90" rx="10" fill="#080808"/><rect x="184" y="162" width="132" height="90" rx="10" fill="#0c0c0c"/><rect x="183" y="161" width="132" height="90" rx="10" fill="#0f0f0f"/><rect x="182" y="160" width="132" height="90" rx="10" fill="#131313"/><rect x="181" y="159" width="132" height="90" rx="10" fill="#161616"/><rect x="180" y="158" width="132" height="90" rx="10" fill="url(#tf)" stroke="#2a2a2e"/><path d="M190 158.75H302" stroke="#52525b" stroke-opacity="0.7"/><text x="246" y="204" text-anchor="middle" class="tv">0</text><text x="246" y="228" text-anchor="middle" class="tl">errors</text></g><g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.6000000000000001s" dur="0.5s" fill="freeze"/><rect x="333" y="163" width="132" height="90" rx="10" fill="#080808"/><rect x="332" y="162" width="132" height="90" rx="10" fill="#0c0c0c"/><rect x="331" y="161" width="132" height="90" rx="10" fill="#0f0f0f"/><rect x="330" y="160" width="132" height="90" rx="10" fill="#131313"/><rect x="329" y="159" width="132" height="90" rx="10" fill="#161616"/><rect x="328" y="158" width="132" height="90" rx="10" fill="url(#tf)" stroke="#2a2a2e"/><path d="M338 158.75H450" stroke="#52525b" stroke-opacity="0.7"/><text x="394" y="204" text-anchor="middle" class="tv">~7.7 ms</text><text x="394" y="228" text-anchor="middle" class="tl">p95 latency</text></g>
+<text x="32" y="292" class="n">Ramped 300 → 2,500 RPS, each stage passing before the next.</text>
+<text x="540" y="75" class="sub">RPS LADDER</text>
+<path d="M530 270H928" stroke="#3f3f46"/>
+<g transform="translate(540 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.3s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-18" width="38" height="18" fill="url(#bf)"/>
+<path d="M38 -18l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -18l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="565" y="234" text-anchor="middle" class="bv" opacity="0">300<animate attributeName="opacity" from="0" to="1" begin="0.8999999999999999s" dur="0.3s" fill="freeze"/></text>
+<text x="559" y="292" text-anchor="middle" class="ax">0 err</text><g transform="translate(606 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-30" width="38" height="30" fill="url(#bf)"/>
+<path d="M38 -30l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -30l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="631" y="222" text-anchor="middle" class="bv" opacity="0">500<animate attributeName="opacity" from="0" to="1" begin="1.15s" dur="0.3s" fill="freeze"/></text>
+<text x="625" y="292" text-anchor="middle" class="ax">0 err</text><g transform="translate(672 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="0.8s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-60" width="38" height="60" fill="url(#bf)"/>
+<path d="M38 -60l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -60l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="697" y="192" text-anchor="middle" class="bv" opacity="0">1k<animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.3s" fill="freeze"/></text>
+<text x="691" y="292" text-anchor="middle" class="ax">0 err</text><g transform="translate(738 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="1.05s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-90" width="38" height="90" fill="url(#bf)"/>
+<path d="M38 -90l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -90l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="763" y="162" text-anchor="middle" class="bv" opacity="0">1.5k<animate attributeName="opacity" from="0" to="1" begin="1.65s" dur="0.3s" fill="freeze"/></text>
+<text x="757" y="292" text-anchor="middle" class="ax">0 err</text><g transform="translate(804 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="1.3s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-120" width="38" height="120" fill="url(#bf)"/>
+<path d="M38 -120l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -120l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="829" y="132" text-anchor="middle" class="bv" opacity="0">2k<animate attributeName="opacity" from="0" to="1" begin="1.9s" dur="0.3s" fill="freeze"/></text>
+<text x="823" y="292" text-anchor="middle" class="ax">0 err</text><g transform="translate(870 270)"><g transform="scale(1 0)">
+<animateTransform attributeName="transform" type="scale" from="1 0" to="1 1" begin="1.55s" dur="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+<rect x="0" y="-150" width="38" height="150" fill="url(#bf)"/>
+<path d="M38 -150l12 -8V-8l-12 8Z" fill="#27272a"/>
+<path d="M0 -150l12 -8h38l-12 8Z" fill="#fafafa"/>
+</g></g>
+<text x="895" y="102" text-anchor="middle" class="bv" opacity="0">2.5k<animate attributeName="opacity" from="0" to="1" begin="2.15s" dur="0.3s" fill="freeze"/></text>
+<text x="889" y="292" text-anchor="middle" class="ax">0 err</text>
 </svg>

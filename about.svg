@@ -1,51 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" aria-label="About Dheeraj Kumar Yadav">
-  <title>About Dheeraj Kumar Yadav</title>
-  <style>
-    .name { font: 600 30px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #fafafa; }
-    .sub { font: 400 16px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #a1a1aa; }
-    .label { font: 600 11px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #71717a; letter-spacing: 1.6px; }
-    .value { font: 400 16px 'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif; fill: #f4f4f5; }
-    .icon { fill: none; stroke: #e4e4e7; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-  </style>
-
-  <rect x="0.5" y="0.5" width="959" height="451" rx="12" fill="#0a0a0a" stroke="#27272a"/>
-
-  <text x="48" y="70" class="name">Dheeraj Kumar Yadav</text>
-  <text x="48" y="98" class="sub">Full-stack and backend engineer</text>
-  <line x1="48" y1="122" x2="912" y2="122" stroke="#27272a"/>
-
-  <!-- Role: briefcase -->
-  <g transform="translate(48 146)">
-    <g class="icon"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></g>
-    <text x="44" y="9" class="label">ROLE</text>
-    <text x="44" y="29" class="value">AI/ML Trainee, Tiger Analytics</text>
-  </g>
-
-  <!-- Focus: code -->
-  <g transform="translate(48 208)">
-    <g class="icon"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
-    <text x="44" y="9" class="label">FOCUS</text>
-    <text x="44" y="29" class="value">Backend systems, mobile apps and machine learning</text>
-  </g>
-
-  <!-- Shipped: smartphone -->
-  <g transform="translate(48 270)">
-    <g class="icon"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></g>
-    <text x="44" y="9" class="label">SHIPPED</text>
-    <text x="44" y="29" class="value">Chor Police on Google Play · 1,000+ installs · 4.4 rating</text>
-  </g>
-
-  <!-- Performance: gauge -->
-  <g transform="translate(48 332)">
-    <g class="icon"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></g>
-    <text x="44" y="9" class="label">PERFORMANCE</text>
-    <text x="44" y="29" class="value">Go backend load-tested to 2,500 requests per second · 0 errors · 7.7 ms p95</text>
-  </g>
-
-  <!-- Building: layers -->
-  <g transform="translate(48 394)">
-    <g class="icon"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></g>
-    <text x="44" y="9" class="label">BUILDING</text>
-    <text x="44" y="29" class="value">A new product in private development, built with Go, Rust and React Native</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="325" viewBox="0 0 960 325" role="img" aria-label="about.go: Dheeraj Kumar Yadav, AI/ML Trainee at Tiger Analytics. Focus: backend, mobile, machine learning. Stack: Go, Rust, TypeScript, React Native, Python. Shipped Chor Police on Google Play, 1,000+ installs, 4.4 rating. Go backend load-tested to 2,500 RPS with 0 errors and 7.7 ms p95. Building a new product.">
+<title>about.go: Dheeraj Kumar Yadav, AI/ML Trainee at Tiger Analytics. Focus: backend, mobile, machine learning. Stack: Go, Rust, TypeScript, React Native, Python. Shipped Chor Police on Google Play, 1,000+ installs, 4.4 rating. Go backend load-tested to 2,500 RPS with 0 errors and 7.7 ms p95. Building a new product.</title>
+<defs><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#18181b"/><stop offset="1" stop-color="#0a0a0a"/></linearGradient></defs>
+<style>
+.tb{font:500 12px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#71717a}
+.cd{font:500 15px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace}.ln{font:500 13px 'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace;fill:#3f3f46}.c{fill:#52525b;font-style:italic}.k{fill:#a1a1aa}.i{fill:#ffffff;font-weight:700}.t{fill:#d4d4d8}.p{fill:#71717a}.f{fill:#a1a1aa}.s{fill:#f4f4f5}
+</style>
+<rect x="8" y="8" width="952" height="317" rx="14" fill="#080808"/><rect x="7" y="7" width="952" height="317" rx="14" fill="#0a0a0a"/><rect x="6" y="6" width="952" height="317" rx="14" fill="#0d0d0d"/><rect x="5" y="5" width="952" height="317" rx="14" fill="#0f0f0f"/><rect x="4" y="4" width="952" height="317" rx="14" fill="#111111"/><rect x="3" y="3" width="952" height="317" rx="14" fill="#131313"/><rect x="2" y="2" width="952" height="317" rx="14" fill="#161616"/><rect x="1" y="1" width="952" height="317" rx="14" fill="#181818"/><rect x="0" y="0" width="952" height="317" rx="14" fill="url(#f)" stroke="#2a2a2e"/><path d="M14 0.75H938" stroke="#52525b" stroke-opacity="0.7"/><path d="M0 34V14a14 14 0 0 1 14 -14H938a14 14 0 0 1 14 14V34Z" fill="#111113"/><path d="M0 34H952" stroke="#232326"/><circle cx="22" cy="17" r="5" fill="#3f3f46"/><circle cx="40" cy="17" r="5" fill="#52525b"/><circle cx="58" cy="17" r="5" fill="#71717a"/><text x="476" y="21" text-anchor="middle" class="tb">about.go</text><path d="M54 40V307" stroke="#1f1f23"/><text x="44" y="60" text-anchor="end" class="ln">1</text><text x="64" y="60" class="cd" xml:space="preserve"><tspan class="c">// Dheeraj Kumar Yadav · full-stack and backend engineer</tspan></text><text x="44" y="87" text-anchor="end" class="ln">2</text><text x="64" y="87" class="cd" xml:space="preserve"><tspan class="k">var </tspan><tspan class="i">dheeraj</tspan><tspan class="p"> = </tspan><tspan class="t">Engineer</tspan><tspan class="p">{</tspan></text><text x="44" y="114" text-anchor="end" class="ln">3</text><text x="64" y="114" class="cd" xml:space="preserve"><tspan class="f">    Role:     </tspan><tspan class="s">"AI/ML Trainee @ Tiger Analytics"</tspan><tspan class="p">,</tspan></text><text x="44" y="141" text-anchor="end" class="ln">4</text><text x="64" y="141" class="cd" xml:space="preserve"><tspan class="f">    Focus:    </tspan><tspan class="k">[]string</tspan><tspan class="p">{</tspan><tspan class="s">"backend"</tspan><tspan class="p">, </tspan><tspan class="s">"mobile"</tspan><tspan class="p">, </tspan><tspan class="s">"machine learning"</tspan><tspan class="p">},</tspan></text><text x="44" y="168" text-anchor="end" class="ln">5</text><text x="64" y="168" class="cd" xml:space="preserve"><tspan class="f">    Stack:    </tspan><tspan class="k">[]string</tspan><tspan class="p">{</tspan><tspan class="s">"Go"</tspan><tspan class="p">, </tspan><tspan class="s">"Rust"</tspan><tspan class="p">, </tspan><tspan class="s">"TypeScript"</tspan><tspan class="p">, </tspan><tspan class="s">"React Native"</tspan><tspan class="p">, </tspan><tspan class="s">"Python"</tspan><tspan class="p">},</tspan></text><text x="44" y="195" text-anchor="end" class="ln">6</text><text x="64" y="195" class="cd" xml:space="preserve"><tspan class="f">    Shipped:  </tspan><tspan class="s">"Chor Police · Google Play · 1,000+ installs · 4.4 rating"</tspan><tspan class="p">,</tspan></text><text x="44" y="222" text-anchor="end" class="ln">7</text><text x="64" y="222" class="cd" xml:space="preserve"><tspan class="f">    Perf:     </tspan><tspan class="s">"2,500 RPS · 0 errors · 7.7 ms p95"</tspan><tspan class="p">,</tspan><tspan class="c">  // load-tested on GCP</tspan></text><text x="44" y="249" text-anchor="end" class="ln">8</text><text x="64" y="249" class="cd" xml:space="preserve"><tspan class="f">    Building: </tspan><tspan class="s">"a new product, in private development"</tspan><tspan class="p">,</tspan></text><text x="44" y="276" text-anchor="end" class="ln">9</text><text x="64" y="276" class="cd" xml:space="preserve"><tspan class="p">}</tspan></text>
 </svg>
