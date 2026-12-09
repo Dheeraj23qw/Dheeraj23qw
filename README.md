@@ -30,6 +30,8 @@
   <img src="./about.svg" alt="About me: full-stack and backend engineer, currently an AI/ML Trainee at Tiger Analytics. Stack: Go, Rust, TypeScript, React Native, PostgreSQL, Redis. Shipped Chor Police on Google Play. Currently building something new in stealth mode." width="100%" />
 </p>
 
+<p align="center"><b>💼 Currently:</b> AI/ML Trainee @ <b>Tiger Analytics</b></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/WORKING%20AT-TIGER%20ANALYTICS%20%C2%B7%20AI%2FML%20TRAINEE-0f0c29?style=for-the-badge&labelColor=f58220" />
   <img src="https://img.shields.io/badge/NOW%20BUILDING-STEALTH%20MODE-0f0c29?style=for-the-badge&labelColor=2ebf91" />
